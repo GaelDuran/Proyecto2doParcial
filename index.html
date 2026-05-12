@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema Geo</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+  <h2>Puntos</h2>
+  <input id="pName" placeholder="Nombre">
+  <input id="pDesc" placeholder="Descripción">
+  <input id="pLat" placeholder="Latitud">
+  <input id="pLng" placeholder="Longitud">
+  <button onclick="savePoint()">Guardar Punto</button>
+
+  <h3>Editar Punto</h3>
+  <input id="epId" placeholder="ID">
+  <input id="epName" placeholder="Nuevo nombre">
+  <input id="epDesc" placeholder="Nueva descripción">
+  <button onclick="updatePoint()">Actualizar Punto</button>
+
+  <div id="pointsList"></div>
+
+  <hr>
+
+  <h2>Rutas</h2>
+  <input id="rName" placeholder="Nombre">
+  <textarea id="rCoords" placeholder="lat,lng;lat,lng"></textarea>
+  <button onclick="saveRoute()">Guardar Ruta</button>
+
+  <h3>Editar Ruta</h3>
+  <input id="erId" placeholder="ID">
+  <input id="erName" placeholder="Nuevo nombre">
+  <textarea id="erCoords" placeholder="lat,lng;lat,lng"></textarea>
+  <button onclick="updateRoute()">Actualizar Ruta</button>
+
+  <div id="routesList"></div>
+
+  <hr>
+
+  <h2>Zonas</h2>
+  <input id="zName" placeholder="Nombre">
+  <textarea id="zCoords" placeholder="lat,lng;lat,lng"></textarea>
+  <button onclick="saveZone()">Guardar Zona</button>
+
+  <h3>Editar Zona</h3>
+  <input id="ezId" placeholder="ID">
+  <input id="ezName" placeholder="Nuevo nombre">
+  <textarea id="ezCoords" placeholder="lat,lng;lat,lng"></textarea>
+  <button onclick="updateZone()">Actualizar Zona</button>
+
+  <div id="zonesList"></div>
+
+  <hr>
+
+  <button onclick="geolocate()">Mi ubicación</button>
+  <button onclick="exportJSON()">Exportar JSON</button>
+
+</div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
